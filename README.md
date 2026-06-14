@@ -1,8 +1,6 @@
 <h1 align="center">Hello, My name is Dadivaldo Mendonça</h1>
 <h3 align="center">Aspiring Software Engineer</h3>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=dadivaldoneto" alt="dadivaldoneto" /></a> </p>
-
 - 🔭 I’m currently working on **a Computer Graphics Image generator**
 
 - 🌱 I’m currently learning **Spring Boot, and Flask**
