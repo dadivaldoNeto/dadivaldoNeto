@@ -7,9 +7,9 @@
 
 <h3 align="left">Aspiring Software Engineer</h3>
 
-- 🔭 I’m currently working on **a Ray Tracer**
+- 🔭 I’m currently working on **42school Final project**
 
-- 🌱 I’m currently learning **Spring Boot**
+- 🌱 I’m currently learning **Go and Gin Framework**
 
 - 📫 How to reach me **dadivaldomendonca010@gmail.com**
 
@@ -23,7 +23,7 @@
 
 ### 💻 Languages & Systems
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,bash,linux" alt="Low Level & Systems" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,go,bash,linux" alt="Low Level & Systems" />
 </p>
 
 ### 🌐 Web Development & Tools
