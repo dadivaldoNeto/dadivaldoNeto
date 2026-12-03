@@ -23,12 +23,12 @@
 
 ### 💻 Languages & Systems
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,go,bash,linux" alt="Low Level & Systems" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,go,py,bash,linux" alt="Low Level & Systems" />
 </p>
 
 ### 🌐 Web Development & Tools
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,spring,ts,bootstrap,git,github" alt="Web Dev & Tools" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,spring,fastapi,ts,bootstrap,git,github" alt="Web Dev & Tools" />
 </p>
 
 ---
